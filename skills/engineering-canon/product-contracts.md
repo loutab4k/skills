@@ -24,6 +24,7 @@ Motion, materials and typography are in the `emilkowalski-apple-design` skill; t
 ## Google API Improvement Proposals
 
 - **A client-supplied request ID makes a mutating call safe to retry.** A repeat returns the first result, or the current state if that result is gone. Supports: no owner rule; advisory. [AIP-155][aip155]
+- **Specify what happens when a write succeeds and its response is lost.** State the key's retention window (for example 24 hours in Stripe v1), what happens when the same key arrives with a different body (reject or keep the first write — choose and test one), how the client checks that a confirmation matches the sent attempt rather than accepting any 200, and when the caller must reconcile separately once the window ends. Supports: engineering.md › Invariants 2 (a shared contract evolves as a whole). [Stripe idempotency][st-idem], [low-level errors][st-err]
 - **Errors carry a stable machine reason and a human message that says how to fix it.** The reason is short UPPER_SNAKE_CASE, unique in its domain; dynamic values go in metadata. Supports: engineering.md › Design (keep error causes). [AIP-193 ErrorInfo][aip193], [messages][aip193m]
 - **Page tokens are opaque; paginate list calls from day one.** Adding pagination later breaks existing clients. Supports: no owner rule; advisory. [AIP-158][aip158]
 - **Old clients keep working against new servers.** No new required fields; changed defaults and formats are breaking too. Supports: engineering.md › Invariants 2 (a shared contract evolves as a whole). [AIP-180][aip180]
@@ -47,6 +48,8 @@ Motion, materials and typography are in the `emilkowalski-apple-design` skill; t
 [re-st]: https://github.com/reactjs/react.dev/blob/046f17d/src/content/learn/choosing-the-state-structure.md#L104
 [re-red]: https://github.com/reactjs/react.dev/blob/046f17d/src/content/learn/extracting-state-logic-into-a-reducer.md#L879
 [aip155]: https://github.com/aip-dev/google.aip.dev/blob/2ccc61a/aip/general/0155.md
+[st-idem]: https://docs.stripe.com/api/idempotent_requests
+[st-err]: https://docs.stripe.com/error-low-level
 [aip193]: https://github.com/aip-dev/google.aip.dev/blob/2ccc61a/aip/general/0193.md#L90
 [aip193m]: https://github.com/aip-dev/google.aip.dev/blob/2ccc61a/aip/general/0193.md#L234
 [aip158]: https://github.com/aip-dev/google.aip.dev/blob/2ccc61a/aip/general/0158.md#L118-L158
