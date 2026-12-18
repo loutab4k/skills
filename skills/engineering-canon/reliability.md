@@ -8,6 +8,7 @@ Entry format and precedence: [SKILL.md](SKILL.md).
 
 - **Measure the four golden signals.** Latency, traffic, errors and saturation of the user-facing path. Supports: core.md › Development cycle, step 2 (failure and how it is noticed). [golden signals][sre-gs]
 - **Alert on symptoms, not causes; every page is actionable.** The symptom says what is broken; the cause says why. Supports: core.md › Development cycle, step 2 (how it is noticed). [symptoms vs causes][sre-sym]
+- **Test the monitor itself: distinguish healthy, failed, and unreadable.** A check fails closed when it cannot inspect its input (such as a permission error on a directory or an unexpected redirect instead of `200`) and resumes healthy signals after repair; pair black-box probes with white-box state checks where needed. Supports: core.md › Development cycle, step 2 (failure and how it is noticed). [black-box vs white-box][sre-bb], [keeping monitoring simple][sre-simp]
 - **Bound retries.** At most a few attempts per request, a budget per client, randomised exponential backoff; clients throttle themselves when the backend rejects. Supports: no owner rule; advisory. [deciding to retry][sre-retry], [client throttling][sre-thr]
 - **Propagate deadlines.** Pass the caller's remaining time down; check it before each expensive stage. Supports: no owner rule; advisory. [deadlines][sre-dl]
 - **Degrade before you fall over.** Shed load or serve cheaper results instead of failing everything. Supports: no owner rule; advisory. [load shedding][sre-shed]
@@ -35,6 +36,8 @@ Entry format and precedence: [SKILL.md](SKILL.md).
 
 [sre-gs]: https://sre.google/sre-book/monitoring-distributed-systems/#xref_monitoring_golden-signals
 [sre-sym]: https://sre.google/sre-book/monitoring-distributed-systems/#symptoms-versus-causes-g0sEi4
+[sre-bb]: https://sre.google/sre-book/monitoring-distributed-systems/#black-box-versus-white-box-q8sJuw
+[sre-simp]: https://sre.google/sre-book/monitoring-distributed-systems/#as-simple-as-possible-no-simpler-lqskHx
 [sre-retry]: https://sre.google/sre-book/handling-overload/#deciding-to-retry-4ksZczHj
 [sre-thr]: https://sre.google/sre-book/handling-overload/#client-side-throttling-a7sYUg
 [sre-dl]: https://sre.google/sre-book/addressing-cascading-failures/#xref_cascading-failure_latency-and-deadlines

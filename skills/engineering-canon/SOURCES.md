@@ -1,6 +1,6 @@
 # Sources for `engineering-canon`
 
-Every link in the four reference files, with its HTTP check and the phrase found in the downloaded content, plus the reuse limits per source. All 84 links returned 200 on 2026-10-17, and the 9 slop-indicator links in culture.md on 2026-10-30; use this file to re-check a link or a licence.
+Every link in the four reference files, with its HTTP check and the phrase found in the downloaded content, plus the reuse limits per source. All 84 links returned 200 on 2026-10-17, the 9 slop-indicator links in culture.md on 2026-10-30, and the 4 idempotency and monitoring links in product-contracts.md and reliability.md on 2026-12-19; use this file to re-check a link or a licence.
 
 ## Method
 
@@ -86,6 +86,8 @@ Every link in the four reference files, with its HTTP check and the phrase found
 | re-st | 200 | "Avoid contradictions in state"; "replace them with one `status` state variable" |
 | re-red | 200 | "Reducers must be pure"; "Each action describes a single user interaction" |
 | aip155 | 200 | "`string request_id`"; "Stale success responses" |
+| st-idem | 200 | "removes keys after they're at least 24 hours old"; "compares incoming parameters to those of the original request" |
+| st-err | 200 | "within the first 24 hours after the original request"; "If the original outcome remains unknown, reconcile it before starting another operation" |
 | aip193 | 200 | "The `reason` field is a short snake_case description"; "UPPER_SNAKE_CASE" |
 | aip193m | 200 | "offer an actionable resolution" |
 | aip158 | 200 | "Page tokens provided by APIs **must** be opaque"; "Adding pagination to an existing RPC is a backwards-incompatible change" |
@@ -106,6 +108,8 @@ The Bot API page listed Bot API 10.3 as its latest version at check time.
 |---|---|---|
 | sre-gs | 200 | "The four golden signals of monitoring are latency, traffic, errors, and saturation" |
 | sre-sym | 200 | "Symptoms Versus Causes"; "Every page should be actionable" |
+| sre-bb | 200 | "Black-box monitoring"; "White-box monitoring" |
+| sre-simp | 200 | "As Simple as Possible, No Simpler" (section anchor `#as-simple-as-possible-no-simpler-lqskHx`) |
 | sre-retry | 200 | "per-request retry budget of up to three attempts"; "per-client retry budget" |
 | sre-thr | 200 | "adaptive throttling"; "Requests above the cap fail locally" |
 | sre-dl | 200 | "Deadline propagation"; "check that there is enough time left" |
@@ -132,6 +136,7 @@ The Bot API page listed Bot API 10.3 as its latest version at check time.
 | Google eng-practices, Go Style Guide | CC BY 3.0 (repo LICENSE) | Paraphrase plus link; short quotes with attribution allowed |
 | Software Engineering at Google | CC BY-NC-ND 4.0 (page footer) | Paraphrase plus link; no adapted copies |
 | Google SRE book | CC BY-NC-ND 4.0 (page footer) | Paraphrase plus link; no adapted copies |
+| Stripe docs | No licence or copyright notice checked; treat as Stripe copyright | Paraphrase plus link |
 | Google AIPs | CC BY 4.0 content, Apache-2.0 code samples (repo LICENSE) | Paraphrase plus link |
 | Linux kernel docs | Kernel tree; per-file licence not checked | Paraphrase plus link |
 | LWN article | "Copyright 2006, Eklektix" | Link only |
