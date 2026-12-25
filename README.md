@@ -35,4 +35,5 @@ Some skills name skills by other authors with an author prefix, such as `mattpoc
 - **[owner-procedure](./skills/owner-procedure/SKILL.md)** — rehearses a multi-step procedure before handing it to the owner to run, and marks each step that could not run.
 - **[park](./skills/park/SKILL.md)** — checkpoints all work so the next session resumes instead of redoing it.
 - **[product-thinking](./skills/product-thinking/SKILL.md)** — a hard-question interview on a product idea that ends in build, don't build or test first.
+- **[reply-style](./skills/reply-style/SKILL.md)** — matches the owner's direct Russian messaging voice (verdict-first, dry pragmatism, zero AI clichés) while switching off automatically for external texts and technical tokens.
 - **[report-writing](./skills/report-writing/SKILL.md)** — PR descriptions, reports, docs, issues and commit messages written result first for their reader.
