@@ -52,8 +52,8 @@ Use the host's motion and design skills to build and review each animation, and 
 - Every fact, name, number and price comes from the client; a missing one is left out.
 - The page holds at 320, 375 and 1440 px, in light and dark.
 
-## 7. Record verdicts
+## 7. Record verdicts & maintain design docs
 
-Write each keep or drop the owner gives into the taste file, in the owner's words, with the reason.
+Write each keep or drop the owner gives into the taste file, in the owner's words, with the reason. When starting or refactoring a project's design documentation, keep a short root `DESIGN.md` index linked to modular layer docs (foundations, patterns, components, inputs, surfaces), machine-readable tokens, and automated checks (`BINDINGS.md`).
 
-Done when every verdict of this session is in the taste file.
+Done when every verdict of this session is in the taste file and the project's design docs match the shipped UI.
