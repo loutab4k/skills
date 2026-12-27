@@ -13,6 +13,6 @@ Published collection of reusable agent skills (`loutab4k/skills`), installed via
 
 ## Downstream sync
 
-- Shared agent rules and host bindings live in `~/Projects/home`, which consumes and syncs these skills downstream.
+- Keep shared agent rules and host bindings in the downstream Dotfiles repository. Only portable skill sources belong here.
 - Keep `README.md` in sync when adding, renaming, or removing public skills.
 - Keep skill docs in English.
